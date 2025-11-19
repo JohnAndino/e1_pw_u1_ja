@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/formularioPersonas.css">
+    <script src="../js/formularioPersonas.js"></script>
+</head>
+<body>
+
+    <div class="container">
+    <header>
+        <h1>Registro</h1>
+    </header>
+    <nav></nav>
+    <section>
+        <div id="id_cuadro">
+        <label for="id_nombre">Nombre: </label>
+        <input id="id_nombre" type="text" >
+        <label for="id_apellido">Apellido: </label>
+        <input id="id_apellido" type="text">
+        <button onclick="guardarPersonas()">Agregar</button>
+        </div>
+
+        <div id="id_tabla">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>
+                            <textarea name="" id="id_areanombres"></textarea>
+                        </th>
+                        <th>
+                            <textarea name="" id="id_areaapellidos"></textarea>
+                        </th>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <aside></aside>
+    <footer></footer>
+    </div>
+    
+</body>
+</html>

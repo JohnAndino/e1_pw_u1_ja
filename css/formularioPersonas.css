@@ -1,0 +1,32 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    margin: 30px;
+}
+
+#id_cuadro {
+    display: flex;
+    border: 5px solid blue;
+    border-radius: 5px;
+    background: red;
+    font-size: 30px;
+    justify-content: center;
+    flex-direction: column;
+    margin: 10px;
+    padding: 10px;
+}
+
+input {
+    display: flex;
+    
+}
+
+button {
+    border-radius: 5px;
+    background: rgb(14, 43, 43);
+    color: rgb(255, 255, 255);
+    border: none;
+}
